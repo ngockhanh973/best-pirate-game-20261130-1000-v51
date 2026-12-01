@@ -8,7 +8,7 @@ A complete pirate game for the [best-pirate-game-20261130-1000](https://make.fun
 
 ## The game
 
-You captain the brig **BRINE MERIDIAN** under Captain Ilsa Karrow, sailing out of Copperlaw Reach across a charted dusk sea. The twist is ballast: **cargo is weight, weight is heel, and heel bends your guns**.
+You captain the brig **LANTERNDUSK** under Captain Ilsa Karrow, sailing out of Copperlaw Reach across a charted dusk sea. The twist is ballast: **cargo is weight, weight is heel, and heel bends your guns**.
 
 - **Sail** — heel 14°, speed 9.2 kn, wind NW 14 kt. The cannon arc bends with the heel and misses the CRIMSON SLOOP. A storm brews NE, gusts 26 kt. Gullrest waits ahead.
 - **Port** — pick 1 of 3: CACAO +12 crates (−180 g, heel 14° → 20°, speed 9.2 → 7.8 kn), POWDER +8 kegs, or CREW +6 hands. Every tradeoff is priced before you pay.

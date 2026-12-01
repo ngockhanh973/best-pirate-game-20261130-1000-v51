@@ -1,7 +1,7 @@
 // LANTERNDUSK tokens — one dusk identity across all four shots.
 // Sea: deep teal. Sky: the AI dusk backdrop (amber moon, teal night).
 // Paper: warm cream chart panels. Ink: near-black green. Enemy: coral red.
-export const SHIP_NAME = 'BRINE MERIDIAN';
+export const SHIP_NAME = 'LANTERNDUSK';
 export const CAPTAIN = 'Ilsa Karrow';
 export const HOME_PORT = 'Copperlaw Reach';
 
